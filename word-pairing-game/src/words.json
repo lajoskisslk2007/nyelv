@@ -1,0 +1,44 @@
+{
+  "words": [
+    {
+      "english": "apple",
+      "hungarian": "alma"
+    },
+    {
+      "english": "book",
+      "hungarian": "könyv"
+    },
+    {
+      "english": "cat",
+      "hungarian": "macska"
+    },
+    {
+      "english": "dog",
+      "hungarian": "kutya"
+    },
+    {
+      "english": "house",
+      "hungarian": "ház"
+    },
+    {
+      "english": "car",
+      "hungarian": "autó"
+    },
+    {
+      "english": "tree",
+      "hungarian": "fa"
+    },
+    {
+      "english": "water",
+      "hungarian": "víz"
+    },
+    {
+      "english": "food",
+      "hungarian": "étel"
+    },
+    {
+      "english": "friend",
+      "hungarian": "barát"
+    }
+  ]
+}
