@@ -1,4 +1,3 @@
-// src/app.js
 let score = 0;
 let words = [];
 let selectedWords = [];
