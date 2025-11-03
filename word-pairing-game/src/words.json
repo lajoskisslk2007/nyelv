@@ -1,44 +1,124 @@
 {
-  "words": [
+  "szavak": [
     {
-      "english": "apple",
-      "hungarian": "alma"
+      "angol": "apple",
+      "magyar": "alma"
     },
     {
-      "english": "book",
-      "hungarian": "könyv"
+      "angol": "book",
+      "magyar": "könyv"
     },
     {
-      "english": "cat",
-      "hungarian": "macska"
+      "angol": "cat",
+      "magyar": "macska"
     },
     {
-      "english": "dog",
-      "hungarian": "kutya"
+      "angol": "dog",
+      "magyar": "kutya"
     },
     {
-      "english": "house",
-      "hungarian": "ház"
+      "angol": "house",
+      "magyar": "ház"
     },
     {
-      "english": "car",
-      "hungarian": "autó"
+      "angol": "car",
+      "magyar": "autó"
     },
     {
-      "english": "tree",
-      "hungarian": "fa"
+      "angol": "tree",
+      "magyar": "fa"
     },
     {
-      "english": "water",
-      "hungarian": "víz"
+      "angol": "water",
+      "magyar": "víz"
     },
     {
-      "english": "food",
-      "hungarian": "étel"
+      "angol": "food",
+      "magyar": "étel"
     },
     {
-      "english": "friend",
-      "hungarian": "barát"
+      "angol": "friend",
+      "magyar": "barát"
+    },
+    {
+      "angol": "sun",
+      "magyar": "nap"
+    },
+    {
+      "angol": "moon",
+      "magyar": "hold"
+    },
+    {
+      "angol": "school",
+      "magyar": "iskola"
+    },
+    {
+      "angol": "teacher",
+      "magyar": "tanár"
+    },
+    {
+      "angol": "student",
+      "magyar": "diák"
+    },
+    {
+      "angol": "window",
+      "magyar": "ablak"
+    },
+    {
+      "angol": "door",
+      "magyar": "ajtó"
+    },
+    {
+      "angol": "table",
+      "magyar": "asztal"
+    },
+    {
+      "angol": "chair",
+      "magyar": "szék"
+    },
+    {
+      "angol": "pen",
+      "magyar": "toll"
+    },
+    {
+      "angol": "street",
+      "magyar": "utca"
+    },
+    {
+      "angol": "city",
+      "magyar": "város"
+    },
+    {
+      "angol": "family",
+      "magyar": "család"
+    },
+    {
+      "angol": "child",
+      "magyar": "gyerek"
+    },
+    {
+      "angol": "mother",
+      "magyar": "anya"
+    },
+    {
+      "angol": "father",
+      "magyar": "apa"
+    },
+    {
+      "angol": "sister",
+      "magyar": "lánytestvér"
+    },
+    {
+      "angol": "brother",
+      "magyar": "fiútestvér"
+    },
+    {
+      "angol": "milk",
+      "magyar": "tej"
+    },
+    {
+      "angol": "bread",
+      "magyar": "kenyér"
     }
   ]
 }
